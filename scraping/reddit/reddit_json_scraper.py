@@ -2,6 +2,8 @@ import asyncio
 import aiohttp
 import traceback
 import datetime as dt
+import threading
+import time
 import bittensor as bt
 from typing import List, Optional
 from common.data import DataEntity, DataLabel, DataSource
@@ -31,6 +33,20 @@ class RedditJsonScraper(Scraper):
     REQUEST_TIMEOUT = 10  # seconds
     MAX_RETRIES = 3
     RETRY_DELAY = 2  # seconds
+    MIN_REQUEST_INTERVAL_SECONDS = 2.5
+    _request_rate_lock = threading.Lock()
+    _next_request_at = 0.0
+
+    @classmethod
+    async def _wait_for_request_slot(cls) -> None:
+        """Space Reddit requests across worker tasks to avoid burst rate limits."""
+        with cls._request_rate_lock:
+            now = time.monotonic()
+            wait_seconds = max(0.0, cls._next_request_at - now)
+            cls._next_request_at = max(now, cls._next_request_at) + cls.MIN_REQUEST_INTERVAL_SECONDS
+
+        if wait_seconds:
+            await asyncio.sleep(wait_seconds)
 
     async def validate(self, entities: List[DataEntity]) -> List[ValidationResult]:
         """
@@ -202,7 +218,8 @@ class RedditJsonScraper(Scraper):
         )
 
         contents = []
-        limit = min(limit, 100)  # Reddit API max is 100
+        limit = min(limit, 100)  # Maximum number of entities to return
+        fetch_limit = 100 if (start_datetime or end_datetime) else limit
 
         try:
             async with aiohttp.ClientSession(headers={"User-Agent": self.USER_AGENT}) as session:
@@ -213,7 +230,7 @@ class RedditJsonScraper(Scraper):
                         try:
                             # Get user's posts
                             # raw_json=1 returns unescaped text to match PRAW output
-                            posts_url = f"{self.BASE_URL}/user/{username}/submitted.json?limit={limit}&raw_json=1"
+                            posts_url = f"{self.BASE_URL}/user/{username}/submitted.json?limit={fetch_limit}&raw_json=1"
                             posts = await self._fetch_posts(session, posts_url)
 
                             for post_data in posts:
@@ -222,7 +239,7 @@ class RedditJsonScraper(Scraper):
                                     contents.append(content)
 
                             # Get user's comments
-                            comments_url = f"{self.BASE_URL}/user/{username}/comments.json?limit={limit}&raw_json=1"
+                            comments_url = f"{self.BASE_URL}/user/{username}/comments.json?limit={fetch_limit}&raw_json=1"
                             comments = await self._fetch_posts(session, comments_url)
 
                             for comment_data in comments:
@@ -245,10 +262,10 @@ class RedditJsonScraper(Scraper):
                         else:  # keyword_mode == "any"
                             search_query = ' OR '.join(f'"{keyword}"' for keyword in keywords)
 
-                        url = f"{self.BASE_URL}/r/{subreddit_name}/search.json?q={search_query}&restrict_sr=1&limit={limit}&sort=new&raw_json=1"
+                        url = f"{self.BASE_URL}/r/{subreddit_name}/search.json?q={search_query}&restrict_sr=1&limit={fetch_limit}&sort=new&raw_json=1"
                     else:
                         # No keywords, just get recent posts
-                        url = f"{self.BASE_URL}/r/{subreddit_name}/new.json?limit={limit}&raw_json=1"
+                        url = f"{self.BASE_URL}/r/{subreddit_name}/new.json?limit={fetch_limit}&raw_json=1"
 
                     posts = await self._fetch_posts(session, url)
 
@@ -265,6 +282,48 @@ class RedditJsonScraper(Scraper):
                         if content and self._matches_criteria(content, keywords, keyword_mode, start_datetime, end_datetime):
                             contents.append(content)
 
+                    # Some OD jobs encode a subreddit as a keyword (for example
+                    # "todayilearned" with subreddit=None). Validators accept a
+                    # subreddit match for Reddit keyword validation, so retry as
+                    # a subreddit when the keyword search itself finds nothing.
+                    if (
+                        not contents
+                        and subreddit_name == "all"
+                        and keywords
+                        and len(keywords) == 1
+                    ):
+                        candidate_subreddit = keywords[0].lower().removeprefix("r/").strip()
+                        if candidate_subreddit and all(
+                            c.isalnum() or c == "_" for c in candidate_subreddit
+                        ):
+                            fallback_url = (
+                                f"{self.BASE_URL}/r/{candidate_subreddit}/new.json"
+                                f"?limit={fetch_limit}&raw_json=1"
+                            )
+                            fallback_posts = await self._fetch_posts(session, fallback_url)
+
+                            for post_data in fallback_posts:
+                                kind = post_data.get("kind", "")
+                                if kind == "t1":
+                                    content = self._parse_comment(post_data)
+                                else:
+                                    content = self._parse_post(post_data)
+
+                                if content and self._matches_criteria(
+                                    content,
+                                    None,
+                                    keyword_mode,
+                                    start_datetime,
+                                    end_datetime,
+                                ):
+                                    contents.append(content)
+
+                            if contents:
+                                bt.logging.info(
+                                    f"Retried Reddit OD keyword '{keywords[0]}' as subreddit "
+                                    f"and found {len(contents)} items"
+                                )
+
         except Exception as e:
             bt.logging.error(f"Failed to perform on-demand scrape: {e}")
             bt.logging.error(traceback.format_exc())
@@ -278,9 +337,12 @@ class RedditJsonScraper(Scraper):
                 continue
             filtered_contents.append(content)
 
+        nsfw_media_filtered_count = len(contents) - len(filtered_contents)
+        filtered_contents = filtered_contents[:limit]
+
         bt.logging.success(
             f"On-demand scrape completed. Found {len(filtered_contents)} items "
-            f"(filtered out {len(contents) - len(filtered_contents)} NSFW+media posts)."
+            f"(filtered out {nsfw_media_filtered_count} NSFW+media posts)."
         )
 
         # Convert to DataEntity objects
@@ -299,6 +361,7 @@ class RedditJsonScraper(Scraper):
         """
         for attempt in range(self.MAX_RETRIES):
             try:
+                await self._wait_for_request_slot()
                 async with session.get(url, timeout=self.REQUEST_TIMEOUT) as response:
                     if response.status == 429:
                         # Rate limited, wait and retry
@@ -362,6 +425,7 @@ class RedditJsonScraper(Scraper):
         json_url = f"{clean_url}.json?raw_json=1"
 
         try:
+            await self._wait_for_request_slot()
             async with session.get(json_url, timeout=self.REQUEST_TIMEOUT) as response:
                 if response.status != 200:
                     return None

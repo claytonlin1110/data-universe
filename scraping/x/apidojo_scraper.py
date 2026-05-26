@@ -26,9 +26,32 @@ class ApiDojoTwitterScraper(Scraper):
 
     # As of 2/5/24 this actor only takes 256 MB in the default config so we can run a full batch without hitting shared actor memory limits.
     concurrent_validates_semaphore = threading.BoundedSemaphore(20)
+    APIFY_HARD_LIMIT_COOLDOWN = dt.timedelta(hours=6)
+    _apify_hard_limit_until: Optional[dt.datetime] = None
 
     def __init__(self, runner: ActorRunner = ActorRunner()):
         self.runner = runner
+
+    @classmethod
+    def _apify_hard_limit_active(cls) -> bool:
+        return (
+            cls._apify_hard_limit_until is not None
+            and dt.datetime.now(dt.timezone.utc) < cls._apify_hard_limit_until
+        )
+
+    @classmethod
+    def _note_apify_failure(cls, exc: Exception) -> bool:
+        if "Monthly usage hard limit exceeded" not in str(exc):
+            return False
+
+        cls._apify_hard_limit_until = (
+            dt.datetime.now(dt.timezone.utc) + cls.APIFY_HARD_LIMIT_COOLDOWN
+        )
+        bt.logging.warning(
+            f"Apify monthly usage hard limit reached; skipping X Apify scrapes until "
+            f"{cls._apify_hard_limit_until.isoformat()}"
+        )
+        return True
 
     async def validate(self, entities: List[DataEntity], allow_low_engagement: bool = False) -> List[ValidationResult]:
         """Validate the correctness of a DataEntity by URI."""
@@ -205,9 +228,18 @@ class ApiDojoTwitterScraper(Scraper):
 
         # Run the Actor and retrieve the scraped data.
         dataset: List[dict] = None
+        if ApiDojoTwitterScraper._apify_hard_limit_active():
+            bt.logging.warning(
+                f"Skipping Twitter scrape because Apify hard-limit cooldown is active until "
+                f"{ApiDojoTwitterScraper._apify_hard_limit_until.isoformat()}"
+            )
+            return []
+
         try:
             dataset: List[dict] = await self.runner.run(run_config, run_input)
-        except Exception:
+        except Exception as e:
+            if ApiDojoTwitterScraper._note_apify_failure(e):
+                return []
             bt.logging.error(
                 f"Failed to scrape tweets using search terms {query}: {traceback.format_exc()}."
             )
@@ -282,9 +314,18 @@ class ApiDojoTwitterScraper(Scraper):
             bt.logging.success(f"Performing on-demand Twitter scrape for URL: {url}")
 
             # Run the Actor and retrieve the scraped data
+            if ApiDojoTwitterScraper._apify_hard_limit_active():
+                bt.logging.warning(
+                    f"Skipping on-demand Twitter URL scrape because Apify hard-limit "
+                    f"cooldown is active until {ApiDojoTwitterScraper._apify_hard_limit_until.isoformat()}"
+                )
+                return []
+
             try:
                 dataset: List[dict] = await self.runner.run(run_config, run_input)
             except Exception as e:
+                if ApiDojoTwitterScraper._note_apify_failure(e):
+                    return []
                 bt.logging.exception(f"Failed to scrape tweet from URL {url}: {str(e)}")
                 return []
 
@@ -358,9 +399,18 @@ class ApiDojoTwitterScraper(Scraper):
         bt.logging.success(f"Performing on-demand Twitter scrape for: {query}")
 
         # Run the Actor and retrieve the scraped data
+        if ApiDojoTwitterScraper._apify_hard_limit_active():
+            bt.logging.warning(
+                f"Skipping on-demand Twitter scrape because Apify hard-limit cooldown "
+                f"is active until {ApiDojoTwitterScraper._apify_hard_limit_until.isoformat()}"
+            )
+            return []
+
         try:
             dataset: List[dict] = await self.runner.run(run_config, run_input)
         except Exception as e:
+            if ApiDojoTwitterScraper._note_apify_failure(e):
+                return []
             bt.logging.exception(f"Failed to scrape tweets using query {query}: {str(e)}")
             return []
 

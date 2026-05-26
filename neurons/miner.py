@@ -26,6 +26,7 @@ import traceback
 import typing
 import bittensor as bt
 import datetime as dt
+import httpx
 from common import constants, utils
 from common.data import CompressedMinerIndex, TimeBucket
 from common.protocol import (
@@ -240,7 +241,9 @@ class Miner:
                 bt.logging.info(
                     f"New desirable data list has been written to total.json"
                 )
-                bt.logging.info(f"Updated dynamic lookup at {dt.datetime.utcnow()}")
+                bt.logging.info(
+                    f"Updated dynamic lookup at {dt.datetime.now(dt.timezone.utc)}"
+                )
 
                 # Sleep for 1 hour before next update
                 bt.logging.info(f"Sleeping for {update_interval // 60} minutes...")
@@ -506,6 +509,12 @@ class Miner:
             miner_upload = OnDemandMinerUpload(data_entities=data)
             bt.logging.debug(f"\nprocessed data (DataContent form): {miner_upload}")
 
+            if dt.datetime.now(dt.timezone.utc) >= job_request.expire_at:
+                bt.logging.warning(
+                    f"Job {job_request.id}: upload window expired after scraping; skipping submission"
+                )
+                return
+
             bt.logging.info(
                 f"Submitting and uploading data for job with id: {job_request.id}"
             )
@@ -514,11 +523,25 @@ class Miner:
                     await client.miner_submit_and_upload(
                         job_id=job_request.id, data=miner_upload
                     )
-            except:
+            except httpx.HTTPStatusError as exc:
+                if exc.response.status_code == 409:
+                    bt.logging.info(
+                        f"Job {job_request.id}: submission already exists, skipping duplicate upload"
+                    )
+                    return
+                if exc.response.status_code == 400 and "upload window expired" in exc.response.text:
+                    bt.logging.warning(
+                        f"Job {job_request.id}: upload window expired before submission"
+                    )
+                    return
                 bt.logging.exception(
                     f"Failed to submit and upload data for job with {job_request.id}"
                 )
-        except:
+            except Exception:
+                bt.logging.exception(
+                    f"Failed to submit and upload data for job with {job_request.id}"
+                )
+        except Exception:
             bt.logging.exception("Failed to process scrape on demand job")
 
     def run_in_background_thread(self):
@@ -749,12 +772,26 @@ class Miner:
                     synapse.data = []
                     return synapse
 
+                reddit_keywords = synapse.keywords or []
+                reddit_subreddit = None
+                if reddit_keywords:
+                    candidate = reddit_keywords[0].strip().removeprefix("r/")
+                    if (
+                        2 <= len(candidate) <= 21
+                        and all(c.isalnum() or c == "_" for c in candidate)
+                    ):
+                        reddit_subreddit = candidate
+                        reddit_keywords = reddit_keywords[1:]
+
+                bt.logging.info(
+                    f"Reddit on-demand routing: subreddit={reddit_subreddit or 'all'}, "
+                    f"keywords={reddit_keywords or None}"
+                )
+
                 data = await scraper.on_demand_scrape(
                     usernames=synapse.usernames,
-                    subreddit=synapse.keywords[0] if synapse.keywords else None,
-                    keywords=(
-                        synapse.keywords[1:] if len(synapse.keywords) > 1 else None
-                    ),
+                    subreddit=reddit_subreddit or "all",
+                    keywords=reddit_keywords or None,
                     keyword_mode=synapse.keyword_mode,
                     start_datetime=start_dt,
                     end_datetime=end_dt,
