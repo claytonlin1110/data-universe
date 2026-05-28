@@ -16,6 +16,7 @@ from scraping.reddit.utils import (
     normalize_label,
     normalize_permalink,
     extract_media_urls,
+    get_time_input,
 )
 from common.protocol import KeywordMode
 
@@ -33,7 +34,7 @@ class RedditJsonScraper(Scraper):
     REQUEST_TIMEOUT = 10  # seconds
     MAX_RETRIES = 3
     RETRY_DELAY = 2  # seconds
-    MIN_REQUEST_INTERVAL_SECONDS = 2.5
+    MIN_REQUEST_INTERVAL_SECONDS = 3.5
     _request_rate_lock = threading.Lock()
     _next_request_at = 0.0
 
@@ -138,22 +139,65 @@ class RedditJsonScraper(Scraper):
         )
 
         # Get the search parameters
-        limit = min(scrape_config.entity_limit, 100)  # Reddit API max is 100
-        sort = self._get_sort_for_date_range(scrape_config.date_range.end)
+        limit = min(scrape_config.entity_limit or 100, 100)
+        sort, top_time_filter = self._get_listing_params(scrape_config.date_range.end)
+        range_start = scrape_config.date_range.start
+        range_end = scrape_config.date_range.end
+        if range_start.tzinfo is None:
+            range_start = range_start.replace(tzinfo=dt.timezone.utc)
+        if range_end.tzinfo is None:
+            range_end = range_end.replace(tzinfo=dt.timezone.utc)
 
         contents = []
+        seen_ids = set()
         try:
             async with aiohttp.ClientSession(headers={"User-Agent": self.USER_AGENT}) as session:
-                # Fetch posts from the subreddit
-                # IMPORTANT: raw_json=1 returns unescaped text (e.g., ">" instead of "&gt;")
-                # This matches PRAW output format for consistent validation with miners
-                url = f"{self.BASE_URL}/r/{subreddit_name}/{sort}.json?limit={limit}&raw_json=1"
-                posts = await self._fetch_posts(session, url)
+                after = None
+                max_pages = 2 if sort == "new" else 3
+                for _ in range(max_pages):
+                    if len(contents) >= limit:
+                        break
 
-                for post_data in posts:
-                    content = self._parse_post(post_data)
-                    if content:
+                    page_limit = min(100, max(limit - len(contents), 25))
+                    url = (
+                        f"{self.BASE_URL}/r/{subreddit_name}/{sort}.json"
+                        f"?limit={page_limit}&raw_json=1"
+                    )
+                    if sort == "top" and top_time_filter:
+                        url = f"{url}&t={top_time_filter}"
+                    if after:
+                        url = f"{url}&after={after}"
+
+                    posts, after = await self._fetch_listing(session, url)
+                    if not posts:
+                        break
+
+                    for post_data in posts:
+                        post_id = post_data.get("data", {}).get("id")
+                        if post_id and post_id in seen_ids:
+                            continue
+                        if post_id:
+                            seen_ids.add(post_id)
+
+                        content = self._parse_post(post_data)
+                        if not content:
+                            continue
+                        # /new always returns fresh posts; only filter when targeting older buckets.
+                        if sort != "new" and not self._matches_criteria(
+                            content,
+                            None,
+                            "any",
+                            range_start,
+                            range_end,
+                        ):
+                            continue
+
                         contents.append(content)
+                        if len(contents) >= limit:
+                            break
+
+                    if not after or (sort == "new" and len(contents) >= limit // 2):
+                        break
 
         except Exception as e:
             bt.logging.error(
@@ -254,13 +298,28 @@ class RedditJsonScraper(Scraper):
                 else:
                     subreddit_name = subreddit.removeprefix("r/") if subreddit.startswith('r/') else subreddit
 
+                    # Some on-demand jobs provide a "keyword" that is actually a subreddit
+                    # name (e.g. "todayilearned" instead of "r/todayilearned"). If it looks
+                    # like a valid subreddit identifier, scrape that subreddit directly to
+                    # ensure the resulting DataEntity labels match the intended label.
+                    od_keywords = keywords
+                    if subreddit_name == "all" and od_keywords:
+                        candidate_subreddit = od_keywords[0].lower().removeprefix("r/").strip()
+                        if candidate_subreddit and (
+                            2 <= len(candidate_subreddit) <= 21
+                            and all(c.isalnum() or c == "_" for c in candidate_subreddit)
+                        ):
+                            subreddit_name = candidate_subreddit
+                            # Remaining keywords (if any) are real keywords to search for.
+                            od_keywords = od_keywords[1:] if len(od_keywords) > 1 else None
+
                     # If we have keywords, use Reddit's search functionality
                     # raw_json=1 returns unescaped text to match PRAW output
-                    if keywords:
+                    if od_keywords:
                         if keyword_mode == "all":
-                            search_query = ' AND '.join(f'"{keyword}"' for keyword in keywords)
+                            search_query = ' AND '.join(f'"{keyword}"' for keyword in od_keywords)
                         else:  # keyword_mode == "any"
-                            search_query = ' OR '.join(f'"{keyword}"' for keyword in keywords)
+                            search_query = ' OR '.join(f'"{keyword}"' for keyword in od_keywords)
 
                         url = f"{self.BASE_URL}/r/{subreddit_name}/search.json?q={search_query}&restrict_sr=1&limit={fetch_limit}&sort=new&raw_json=1"
                     else:
@@ -279,7 +338,7 @@ class RedditJsonScraper(Scraper):
                         else:
                             content = self._parse_post(post_data)  # Default to post parsing
 
-                        if content and self._matches_criteria(content, keywords, keyword_mode, start_datetime, end_datetime):
+                        if content and self._matches_criteria(content, od_keywords, keyword_mode, start_datetime, end_datetime):
                             contents.append(content)
 
                     # Some OD jobs encode a subreddit as a keyword (for example
@@ -289,10 +348,10 @@ class RedditJsonScraper(Scraper):
                     if (
                         not contents
                         and subreddit_name == "all"
-                        and keywords
-                        and len(keywords) == 1
+                        and od_keywords
+                        and len(od_keywords) == 1
                     ):
-                        candidate_subreddit = keywords[0].lower().removeprefix("r/").strip()
+                        candidate_subreddit = od_keywords[0].lower().removeprefix("r/").strip()
                         if candidate_subreddit and all(
                             c.isalnum() or c == "_" for c in candidate_subreddit
                         ):
@@ -352,19 +411,15 @@ class RedditJsonScraper(Scraper):
 
         return data_entities
 
-    async def _fetch_posts(self, session: aiohttp.ClientSession, url: str) -> List[dict]:
-        """
-        Fetch posts from Reddit's JSON API with retry logic.
-
-        Returns:
-            List of post/comment data dictionaries
-        """
+    async def _fetch_listing(
+        self, session: aiohttp.ClientSession, url: str
+    ) -> tuple[List[dict], Optional[str]]:
+        """Fetch a Reddit listing page and return posts plus pagination cursor."""
         for attempt in range(self.MAX_RETRIES):
             try:
                 await self._wait_for_request_slot()
                 async with session.get(url, timeout=self.REQUEST_TIMEOUT) as response:
                     if response.status == 429:
-                        # Rate limited, wait and retry
                         retry_after = int(response.headers.get("Retry-After", self.RETRY_DELAY))
                         bt.logging.warning(f"Rate limited, waiting {retry_after}s before retry...")
                         await asyncio.sleep(retry_after)
@@ -375,20 +430,22 @@ class RedditJsonScraper(Scraper):
                         if attempt < self.MAX_RETRIES - 1:
                             await asyncio.sleep(self.RETRY_DELAY)
                             continue
-                        return []
+                        return [], None
 
                     data = await response.json()
+                    children: List[dict] = []
+                    after: Optional[str] = None
 
-                    # Reddit JSON API returns data in "data" -> "children" structure
                     if isinstance(data, dict) and "data" in data:
-                        children = data["data"].get("children", [])
-                        return children
-                    elif isinstance(data, list) and len(data) > 0:
-                        # Sometimes Reddit returns a list (e.g., for comments)
-                        if "data" in data[0]:
-                            return data[0]["data"].get("children", [])
+                        listing = data["data"]
+                        children = listing.get("children", [])
+                        after = listing.get("after")
+                    elif isinstance(data, list) and len(data) > 0 and "data" in data[0]:
+                        listing = data[0]["data"]
+                        children = listing.get("children", [])
+                        after = listing.get("after")
 
-                    return []
+                    return children, after
 
             except asyncio.TimeoutError:
                 bt.logging.warning(f"Timeout fetching {url}, attempt {attempt + 1}/{self.MAX_RETRIES}")
@@ -401,7 +458,12 @@ class RedditJsonScraper(Scraper):
                     await asyncio.sleep(self.RETRY_DELAY)
                     continue
 
-        return []
+        return [], None
+
+    async def _fetch_posts(self, session: aiohttp.ClientSession, url: str) -> List[dict]:
+        """Fetch posts from Reddit's JSON API with retry logic."""
+        posts, _ = await self._fetch_listing(session, url)
+        return posts
 
     async def _fetch_content_from_url(
         self,
@@ -584,17 +646,15 @@ class RedditJsonScraper(Scraper):
 
         return True
 
-    def _get_sort_for_date_range(self, end_date: dt.datetime) -> str:
-        """
-        Determine the sort order based on the date range.
-        """
+    def _get_listing_params(self, end_date: dt.datetime) -> tuple[str, Optional[str]]:
+        """Pick listing sort + top time filter to match the coordinator time bucket."""
         now = dt.datetime.now(tz=dt.timezone.utc)
-        days_ago = (now - end_date).days
+        if end_date.tzinfo is None:
+            end_date = end_date.replace(tzinfo=dt.timezone.utc)
 
-        if days_ago <= 1:
-            return "new"
-        else:
-            return "top"
+        if now - end_date < dt.timedelta(minutes=90):
+            return "new", None
+        return "top", get_time_input(end_date)
 
 
 async def test_scrape():

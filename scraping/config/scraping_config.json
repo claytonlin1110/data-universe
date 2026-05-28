@@ -2,73 +2,105 @@
     "scraper_configs": [
         {
             "scraper_id": "Reddit.json",
-            "cadence_seconds": 45,
+            "cadence_seconds": 60,
             "labels_to_scrape": [
                 {
                     "label_choices": [
-                        "r/gamedev",
-                        "r/rust",
-                        "r/c_programming",
-                        "r/commandline",
-                        "r/demoscene",
-                        "r/programming",
-                        "r/ruby",
-                        "r/haskell",
-                        "r/functionalprogramming",
-                        "r/lisp"
+                        "r/ancienthistory",
+                        "r/medievalhistory",
+                        "r/byzantium",
+                        "r/askhistorians",
+                        "r/badhistory",
+                        "r/artefactporn",
+                        "r/historyporn",
+                        "r/militaryhistory",
+                        "r/napoleonicwars",
+                        "r/romanempire",
+                        "r/ancientrome",
+                        "r/ancientgreece",
+                        "r/mesopotamia"
                     ],
-                    "max_age_hint_minutes": 1440,
+                    "max_age_hint_minutes": 180,
                     "max_data_entities": 100
                 },
                 {
                     "label_choices": [
-                        "r/gamedev",
-                        "r/programming",
-                        "r/rust",
-                        "r/c_programming",
-                        "r/commandline",
-                        "r/forth",
-                        "r/livecoding",
-                        "r/apljk",
-                        "r/functionalprogramming",
-                        "r/demoscene"
+                        "r/georgism",
+                        "r/distributism",
+                        "r/accelerationism",
+                        "r/ultraleft",
+                        "r/syndicalism",
+                        "r/mutualism",
+                        "r/leftcommunism",
+                        "r/councilcommunism"
                     ],
-                    "max_age_hint_minutes": 1440,
+                    "max_age_hint_minutes": 120,
                     "max_data_entities": 100
                 },
                 {
                     "label_choices": [
-                        "r/saudiarabia",
-                        "r/wallstreetbets",
-                        "r/suggestmeabook",
-                        "r/sonyalpha",
-                        "r/scams",
-                        "r/selfimprovement",
-                        "r/ubiquiti",
-                        "r/sewing",
-                        "r/sephora",
-                        "r/kpophelp"
+                        "r/anarchocapitalism",
+                        "r/libertarianmeme",
+                        "r/darkenlightenment",
+                        "r/paleoconservative",
+                        "r/postleftanarchism",
+                        "r/anarchy101",
+                        "r/socialistprogrammers",
+                        "r/debateanarchism"
                     ],
-                    "max_age_hint_minutes": 1440,
+                    "max_age_hint_minutes": 120,
                     "max_data_entities": 100
                 },
                 {
                     "label_choices": [
-                        "r/wildrift",
-                        "r/palia",
-                        "r/zelda",
-                        "r/thinkpad",
-                        "r/rochester",
-                        "r/vegas",
-                        "r/thailand",
-                        "r/sanjose",
-                        "r/saltlakecity",
-                        "r/tax",
-                        "r/wikipedia",
-                        "r/twincities",
-                        "r/spaceporn"
+                        "r/irishpolitics",
+                        "r/scottishpolitics",
+                        "r/welshpolitics",
+                        "r/europeanfederalists",
+                        "r/askbalkans",
+                        "r/ukraineconflict",
+                        "r/caucasus",
+                        "r/asean"
                     ],
-                    "max_age_hint_minutes": 1440,
+                    "max_age_hint_minutes": 150,
+                    "max_data_entities": 100
+                },
+                {
+                    "label_choices": [
+                        "r/credibledefense",
+                        "r/noncredibledefense",
+                        "r/warcollege",
+                        "r/intelligence",
+                        "r/geostrategy",
+                        "r/geopolitics",
+                        "r/foreignpolicy",
+                        "r/securitystudies"
+                    ],
+                    "max_age_hint_minutes": 150,
+                    "max_data_entities": 100
+                },
+                {
+                    "label_choices": [
+                        "r/politicaldiscussion",
+                        "r/neutralpolitics",
+                        "r/ukpolitics",
+                        "r/conservative",
+                        "r/democrats",
+                        "r/republican",
+                        "r/libertarian",
+                        "r/socialdemocracy"
+                    ],
+                    "max_age_hint_minutes": 120,
+                    "max_data_entities": 100
+                },
+                {
+                    "label_choices": [
+                        "r/news",
+                        "r/worldnews",
+                        "r/animation",
+                        "r/disney"
+                    ],
+                    "max_age_hint_minutes": 90,
                     "max_data_entities": 100
                 }
             ]

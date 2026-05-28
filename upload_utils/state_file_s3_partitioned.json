@@ -6,10 +6,10 @@
     "last_processed_time": "2026-05-25T16:00:18.547479"
   },
   "crawler-0-xnyn-cexmxmg70lbpbr2e": {
-    "last_datetime": "2026-05-25T03:45:30+00:00",
-    "last_uri": "https://www.reddit.com/r/SanJose/comments/1tmxeot/tennis_players_of_san_jose_which_courts_are_the/",
-    "total_records_processed": 2,
-    "last_processed_time": "2026-05-25T18:12:14.411808"
+    "last_datetime": "2026-05-28T06:19:55+00:00",
+    "last_uri": "https://www.reddit.com/r/tennis/comments/1tpv60c/grand_slam_tennis_goodbye_tennis_on_youtube/",
+    "total_records_processed": 6,
+    "last_processed_time": "2026-05-28T07:03:44.600160"
   },
   "crawler-0-multicrawler-52adb58f-d19e-41dd-9e4c-bf081d78824b": {
     "last_datetime": "2026-05-25T12:57:56+00:00",
@@ -24,10 +24,10 @@
     "last_processed_time": "2026-05-25T16:00:22.535017"
   },
   "crawler-11-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c": {
-    "last_datetime": "2026-05-26T02:58:16+00:00",
-    "last_uri": "https://www.reddit.com/r/kpophelp/comments/1tnu8ij/help_find_bts_netflix_icon_avatar_ids/",
-    "total_records_processed": 55,
-    "last_processed_time": "2026-05-26T03:32:14.255241"
+    "last_datetime": "2026-05-27T04:47:22+00:00",
+    "last_uri": "https://www.reddit.com/r/wallstreetbets/comments/1tov7u7/my_wsb_inspired_strategy_of_gambling_and_praying/",
+    "total_records_processed": 57,
+    "last_processed_time": "2026-05-27T05:02:44.504804"
   },
   "crawler-17-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c": {
     "last_datetime": "2026-05-26T01:13:25+00:00",
@@ -114,10 +114,10 @@
     "last_processed_time": "2026-05-26T01:31:52.928354"
   },
   "crawler-10-3b6711bf-d7d0-4d55-83d8-0c4bea6ff4fd": {
-    "last_datetime": "2026-05-26T01:08:17+00:00",
-    "last_uri": "https://www.reddit.com/r/kpophelp/comments/1tnrqwb/any_custom_light_stick_websitespeople_that_i/",
-    "total_records_processed": 102,
-    "last_processed_time": "2026-05-26T01:31:53.832166"
+    "last_datetime": "2026-05-27T00:50:33+00:00",
+    "last_uri": "https://www.reddit.com/r/kpophelp/comments/1topyxs/what_is_this_song_i_think_this_song_is_kpop/",
+    "total_records_processed": 105,
+    "last_processed_time": "2026-05-27T02:26:14.737860"
   },
   "crawler-0-multicrawler-80ba3649-6816-4d0d-b189-481dd992976e": {
     "last_datetime": "2026-05-25T17:40:20+00:00",
@@ -216,10 +216,10 @@
     "last_processed_time": "2026-05-26T01:32:10.341744"
   },
   "crawler-1-multicrawler-93adf3d2-8d53-463a-80ab-ac946454047a": {
-    "last_datetime": "2026-05-26T03:56:11+00:00",
-    "last_uri": "https://www.reddit.com/r/gamedev/comments/1tnvi4c/dmca_abuse_guy_is_probably_crashing_out_after_ue6/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:47.965598"
+    "last_datetime": "2026-05-28T01:03:04+00:00",
+    "last_uri": "https://www.reddit.com/r/gamedev/comments/1tpoisb/is_it_normal_to_feel_unsatisfied_with_the_end_of/",
+    "total_records_processed": 105,
+    "last_processed_time": "2026-05-28T01:30:33.122278"
   },
   "crawler-1-multicrawler-b9cb67e6-3be7-453b-b412-d3b1468f8586": {
     "last_datetime": "2026-05-24T09:51:53+00:00",
@@ -228,34 +228,34 @@
     "last_processed_time": "2026-05-26T04:49:49.877329"
   },
   "crawler-1-multicrawler-84a58f9b-c510-4133-b5d5-78bced8c33c6": {
-    "last_datetime": "2026-05-26T00:25:57+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1tnqsh6/freenet_a_peertopeer_platform_for_realtime/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:50.630783"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T07:03:47.677291"
   },
   "crawler-1-multicrawler-f5f36cee-3e91-4969-8f80-bda1fa92eddc": {
-    "last_datetime": "2026-05-26T02:40:46+00:00",
-    "last_uri": "https://www.reddit.com/r/ruby/comments/1tntuni/is_ruby_on_rails_still_relevant/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:51.927462"
+    "last_datetime": "2026-05-28T07:00:16+00:00",
+    "last_uri": "https://www.reddit.com/r/ruby/comments/1tpvw2m/ai_didnt_create_these_problems_it_just_stopped/",
+    "total_records_processed": 102,
+    "last_processed_time": "2026-05-28T09:04:39.468883"
   },
   "crawler-1-multicrawler-ede83707-20c4-4476-92cf-55c3138d6f43": {
-    "last_datetime": "2026-05-26T05:10:47+00:00",
-    "last_uri": "https://www.reddit.com/r/lisp/comments/1tnx1em/ru_\u0445\u043e\u0447\u0443_\u0438\u0437\u0443\u0447\u0438\u0442\u044c_lisp_\u043f\u043e\u0441\u043e\u0432\u0435\u0442\u0443\u0439\u0442\u0435_\u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u044b/",
-    "total_records_processed": 101,
-    "last_processed_time": "2026-05-26T05:45:39.182660"
+    "last_datetime": "2026-05-27T11:35:31+00:00",
+    "last_uri": "https://www.reddit.com/r/lisp/comments/1tp2vq2/a_brief_note_about_slot_access_cost_in_common_lisp/",
+    "total_records_processed": 102,
+    "last_processed_time": "2026-05-27T12:18:28.839315"
   },
   "crawler-1-multicrawler-8c289fd4-e216-46b7-ba37-b64e14c138d4": {
-    "last_datetime": "2026-05-26T00:25:57+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1tnqsh6/freenet_a_peertopeer_platform_for_realtime/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:53.578233"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T07:03:52.070181"
   },
   "crawler-1-multicrawler-0694456a-36c5-43f0-9c0d-cde7c83663c3": {
-    "last_datetime": "2026-05-25T23:44:05+00:00",
-    "last_uri": "https://www.reddit.com/r/Demoscene/comments/1tnpt1k/building_big_web_demo_a_nostalgic_browserbased/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:54.791039"
+    "last_datetime": "2026-05-27T15:51:05+00:00",
+    "last_uri": "https://www.reddit.com/r/Demoscene/comments/1tp9m0t/demoscene_report_27_may_2026/",
+    "total_records_processed": 102,
+    "last_processed_time": "2026-05-27T16:59:12.168260"
   },
   "crawler-1-multicrawler-a826e609-15dc-41a2-a15e-6932582f8166": {
     "last_datetime": "2026-05-23T22:12:18+00:00",
@@ -264,70 +264,70 @@
     "last_processed_time": "2026-05-26T04:49:55.534508"
   },
   "crawler-1-multicrawler-076e1333-17b4-4e86-b59c-3b8baa8166d3": {
-    "last_datetime": "2026-05-26T00:25:57+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1tnqsh6/freenet_a_peertopeer_platform_for_realtime/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:56.603434"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T07:03:53.460556"
   },
   "crawler-1-multicrawler-5d3911b6-3797-4818-be2a-925a50d8c7fd": {
-    "last_datetime": "2026-05-26T00:25:57+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1tnqsh6/freenet_a_peertopeer_platform_for_realtime/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:57.651485"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T07:03:54.408025"
   },
   "crawler-1-multicrawler-9c1ae29f-1b90-49b5-8de8-6eaeeaead812": {
-    "last_datetime": "2026-05-26T00:25:57+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1tnqsh6/freenet_a_peertopeer_platform_for_realtime/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:58.684691"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T07:03:55.215221"
   },
   "crawler-1-multicrawler-822a4474-115a-42be-a7b1-df39a46a7e80": {
-    "last_datetime": "2026-05-26T00:25:57+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1tnqsh6/freenet_a_peertopeer_platform_for_realtime/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:49:59.702339"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T07:03:56.254009"
   },
   "crawler-1-multicrawler-e6dbb23c-cb61-435f-8a7e-d326283c5fbb": {
-    "last_datetime": "2026-05-26T06:21:09+00:00",
-    "last_uri": "https://www.reddit.com/r/C_Programming/comments/1tnyel8/kernel_dev_guidance/",
-    "total_records_processed": 101,
-    "last_processed_time": "2026-05-26T07:45:46.729705"
+    "last_datetime": "2026-05-28T07:30:02+00:00",
+    "last_uri": "https://www.reddit.com/r/C_Programming/comments/1tpwfgd/how_to_set_up_sdl_3_on_dev_c/",
+    "total_records_processed": 104,
+    "last_processed_time": "2026-05-28T09:04:44.462444"
   },
   "crawler-1-multicrawler-0d81a4d7-17d8-49ea-84b7-ffad6ee82d79": {
-    "last_datetime": "2026-05-24T10:31:06+00:00",
-    "last_uri": "https://www.reddit.com/r/haskell/comments/1tm8ipe/lambdaonlambda_serverless_haskell_on_aws/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:50:02.140745"
+    "last_datetime": "2026-05-28T05:12:18+00:00",
+    "last_uri": "https://www.reddit.com/r/haskell/comments/1tptw9p/help_me_get_back_up_to_date_after_5_years_away/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T06:31:05.749324"
   },
   "crawler-1-multicrawler-9f98d61c-56c3-4f9f-ab0a-28e7f6f44f8f": {
-    "last_datetime": "2026-05-26T06:17:22+00:00",
-    "last_uri": "https://www.reddit.com/r/commandline/comments/1tnyc00/ink_or_opentui/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T07:45:47.540341"
+    "last_datetime": "2026-05-28T02:36:51+00:00",
+    "last_uri": "https://www.reddit.com/r/commandline/comments/1tpqmmy/yazi_terminal_file_manager_now_supports_drag_and/",
+    "total_records_processed": 104,
+    "last_processed_time": "2026-05-28T03:30:57.208832"
   },
   "crawler-1-multicrawler-2bf2b633-a83b-4d3c-bc6a-6fb05e98f736": {
-    "last_datetime": "2026-05-26T00:25:57+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1tnqsh6/freenet_a_peertopeer_platform_for_realtime/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:50:04.076722"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T07:03:59.044345"
   },
   "crawler-1-multicrawler-89cd5b74-c74f-48a0-abf9-16976c93f6cb": {
-    "last_datetime": "2026-05-26T00:25:57+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1tnqsh6/freenet_a_peertopeer_platform_for_realtime/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:50:05.125423"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T07:04:00.146307"
   },
   "crawler-1-multicrawler-99f8e618-01a6-492f-840b-6ceaca0fc47d": {
-    "last_datetime": "2026-05-26T02:40:46+00:00",
-    "last_uri": "https://www.reddit.com/r/ruby/comments/1tntuni/is_ruby_on_rails_still_relevant/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T04:50:05.854387"
+    "last_datetime": "2026-05-28T07:00:16+00:00",
+    "last_uri": "https://www.reddit.com/r/ruby/comments/1tpvw2m/ai_didnt_create_these_problems_it_just_stopped/",
+    "total_records_processed": 102,
+    "last_processed_time": "2026-05-28T09:04:46.292291"
   },
   "crawler-1-multicrawler-b96ab673-8ce8-4815-9507-e5110baf3c79": {
-    "last_datetime": "2026-05-26T03:40:00+00:00",
-    "last_uri": "https://www.reddit.com/r/rust/comments/1tnv5wv/gitoxide_in_may/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T05:45:37.279638"
+    "last_datetime": "2026-05-28T01:07:32+00:00",
+    "last_uri": "https://www.reddit.com/r/rust/comments/1tpomh7/building_a_secure_realtime_chat_app_in_rust/",
+    "total_records_processed": 107,
+    "last_processed_time": "2026-05-28T01:30:32.024294"
   },
   "crawler-1-multicrawler-5cd66478-0c61-42b7-ac3d-f107e858d4bb": {
     "last_datetime": "2026-05-24T09:51:53+00:00",
@@ -336,70 +336,70 @@
     "last_processed_time": "2026-05-26T11:45:57.242019"
   },
   "crawler-1-multicrawler-ff05b3b3-b90f-411d-8fe4-e1138f03774c": {
-    "last_datetime": "2026-05-26T10:20:57+00:00",
-    "last_uri": "https://www.reddit.com/r/ruby/comments/1to2qtp/five_foundations_for_building_complex_rails_apps/",
-    "total_records_processed": 102,
-    "last_processed_time": "2026-05-26T11:45:58.354035"
+    "last_datetime": "2026-05-28T07:00:16+00:00",
+    "last_uri": "https://www.reddit.com/r/ruby/comments/1tpvw2m/ai_didnt_create_these_problems_it_just_stopped/",
+    "total_records_processed": 104,
+    "last_processed_time": "2026-05-28T09:04:34.123869"
   },
   "crawler-1-multicrawler-d72e7ba7-bdca-4ecc-84d4-fc3462c6055a": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:00.243646"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:03:39.720995"
   },
   "crawler-1-multicrawler-e7a1c5ca-11c9-4730-b79d-07330d764c2d": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:00.943266"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:03:40.452466"
   },
   "crawler-1-multicrawler-d6b62634-a2e0-4f6d-a1bf-e463003796b3": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:01.629952"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:03:41.482268"
   },
   "crawler-1-multicrawler-6fdcdb8b-2f83-4328-91cf-32eeeb6a3fc7": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:03.638979"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:03:45.773245"
   },
   "crawler-1-multicrawler-c15051f3-1a7a-4c3c-873a-8f8f1c9966cc": {
-    "last_datetime": "2026-05-26T05:10:47+00:00",
-    "last_uri": "https://www.reddit.com/r/lisp/comments/1tnx1em/ru_\u0445\u043e\u0447\u0443_\u0438\u0437\u0443\u0447\u0438\u0442\u044c_lisp_\u043f\u043e\u0441\u043e\u0432\u0435\u0442\u0443\u0439\u0442\u0435_\u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u044b/",
-    "total_records_processed": 101,
-    "last_processed_time": "2026-05-26T11:46:05.048772"
+    "last_datetime": "2026-05-27T11:35:31+00:00",
+    "last_uri": "https://www.reddit.com/r/lisp/comments/1tp2vq2/a_brief_note_about_slot_access_cost_in_common_lisp/",
+    "total_records_processed": 102,
+    "last_processed_time": "2026-05-27T12:18:26.186754"
   },
   "crawler-1-multicrawler-8795ce69-9ff2-43ab-a160-0abce789a5a8": {
-    "last_datetime": "2026-05-26T10:14:26+00:00",
-    "last_uri": "https://www.reddit.com/r/C_Programming/comments/1to2m25/is_there_a_convention_for_define_define/",
-    "total_records_processed": 205,
-    "last_processed_time": "2026-05-26T11:46:06.608659"
+    "last_datetime": "2026-05-28T07:30:02+00:00",
+    "last_uri": "https://www.reddit.com/r/C_Programming/comments/1tpwfgd/how_to_set_up_sdl_3_on_dev_c/",
+    "total_records_processed": 208,
+    "last_processed_time": "2026-05-28T09:04:41.412091"
   },
   "crawler-1-multicrawler-735ece4f-ff39-46ee-be13-7c1cd347d18e": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:07.362073"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:03:50.851400"
   },
   "crawler-1-multicrawler-140f8b0e-b489-4f83-8972-ab12ca2938ed": {
-    "last_datetime": "2026-05-24T16:57:14+00:00",
-    "last_uri": "https://www.reddit.com/r/haskell/comments/1tmhmgz/does_a_haskell_programmer_need_all_the_crazy/",
-    "total_records_processed": 101,
-    "last_processed_time": "2026-05-26T11:46:08.684174"
+    "last_datetime": "2026-05-28T05:12:18+00:00",
+    "last_uri": "https://www.reddit.com/r/haskell/comments/1tptw9p/help_me_get_back_up_to_date_after_5_years_away/",
+    "total_records_processed": 103,
+    "last_processed_time": "2026-05-28T06:31:03.474194"
   },
   "crawler-1-multicrawler-2e6f2fa4-902c-47da-9e8b-994e0ef8db4e": {
-    "last_datetime": "2026-05-26T11:27:03+00:00",
-    "last_uri": "https://www.reddit.com/r/rust/comments/1to438q/boquilahub_05_now_it_includes_sota_ai_models_for/",
-    "total_records_processed": 107,
-    "last_processed_time": "2026-05-26T11:46:09.845175"
+    "last_datetime": "2026-05-28T01:07:32+00:00",
+    "last_uri": "https://www.reddit.com/r/rust/comments/1tpomh7/building_a_secure_realtime_chat_app_in_rust/",
+    "total_records_processed": 114,
+    "last_processed_time": "2026-05-28T01:30:36.742679"
   },
   "crawler-1-multicrawler-9e14119c-08d3-460e-9cfc-d455d4eb9ce6": {
-    "last_datetime": "2026-05-25T23:44:05+00:00",
-    "last_uri": "https://www.reddit.com/r/Demoscene/comments/1tnpt1k/building_big_web_demo_a_nostalgic_browserbased/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T11:46:10.679655"
+    "last_datetime": "2026-05-27T15:51:05+00:00",
+    "last_uri": "https://www.reddit.com/r/Demoscene/comments/1tp9m0t/demoscene_report_27_may_2026/",
+    "total_records_processed": 102,
+    "last_processed_time": "2026-05-27T16:59:13.697365"
   },
   "crawler-1-multicrawler-f19dbe9c-63fd-42d7-ad96-ba7404c8c007": {
     "last_datetime": "2026-05-23T22:12:18+00:00",
@@ -408,94 +408,94 @@
     "last_processed_time": "2026-05-26T11:46:11.354214"
   },
   "crawler-1-multicrawler-9d54fcf9-50b9-4a31-bdd1-60e322cd6d5a": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:12.356857"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:03:57.259834"
   },
   "crawler-1-multicrawler-f8d0539a-2224-41c8-ba5b-579634932f19": {
-    "last_datetime": "2026-05-26T11:34:57+00:00",
-    "last_uri": "https://www.reddit.com/r/gamedev/comments/1to493h/parries_are_overused_but_not_overrated/",
-    "total_records_processed": 114,
-    "last_processed_time": "2026-05-26T11:46:13.076408"
+    "last_datetime": "2026-05-28T01:03:04+00:00",
+    "last_uri": "https://www.reddit.com/r/gamedev/comments/1tpoisb/is_it_normal_to_feel_unsatisfied_with_the_end_of/",
+    "total_records_processed": 119,
+    "last_processed_time": "2026-05-28T01:30:38.346625"
   },
   "crawler-1-multicrawler-191c4e1f-8251-4140-8eaf-d8a75e8b7605": {
-    "last_datetime": "2026-05-26T08:55:45+00:00",
-    "last_uri": "https://www.reddit.com/r/commandline/comments/1to164i/i_got_tired_of_opening_a_browser_just_to_practice/",
-    "total_records_processed": 103,
-    "last_processed_time": "2026-05-26T11:46:14.421041"
+    "last_datetime": "2026-05-28T02:36:51+00:00",
+    "last_uri": "https://www.reddit.com/r/commandline/comments/1tpqmmy/yazi_terminal_file_manager_now_supports_drag_and/",
+    "total_records_processed": 107,
+    "last_processed_time": "2026-05-28T03:30:58.559846"
   },
   "crawler-1-multicrawler-8b5e92f5-b2ef-411c-90b8-2053d975a7db": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:15.127358"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:01.180523"
   },
   "crawler-1-multicrawler-691f44bc-d048-499f-baf1-5511d9742ca7": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:16.177759"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:01.878988"
   },
   "crawler-1-multicrawler-b1b11ea0-b1b4-4216-97e5-cb9a538316e6": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:16.981009"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:03.468407"
   },
   "crawler-1-multicrawler-3d425868-f2f5-487f-a3f8-aa6f31e4d67d": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:18.056332"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:04.192885"
   },
   "crawler-1-multicrawler-0f35f340-8cb8-4d9d-af8c-76af266e63c5": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:18.852768"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:09.306755"
   },
   "crawler-1-multicrawler-8800bf2c-0077-4425-8fa6-30c025d94081": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:20.163482"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:10.757767"
   },
   "crawler-1-multicrawler-22d3b9a5-f6f5-4a81-8488-884f18812868": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:22.279309"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:17.743392"
   },
   "crawler-1-multicrawler-afab2b59-d64d-4c46-8952-22a049b10a06": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:23.269128"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:18.520762"
   },
   "crawler-1-multicrawler-eda13680-a4fc-4b9a-ac6c-d607634e2ea3": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:23.958016"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:19.229344"
   },
   "crawler-1-multicrawler-646720a0-c6c4-47e9-a9a7-d4a5a4ad746c": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:24.714530"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:23.851711"
   },
   "crawler-1-multicrawler-98edf655-270a-4ef7-9c63-a26eef4b37da": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:25.431516"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:25.005989"
   },
   "crawler-1-multicrawler-bf05648c-df62-46ef-bbd2-c9bf0c32537c": {
-    "last_datetime": "2026-05-26T10:49:08+00:00",
-    "last_uri": "https://www.reddit.com/r/programming/comments/1to3asu/finops_for_ai_track_what_your_code_actually_costs/",
-    "total_records_processed": 110,
-    "last_processed_time": "2026-05-26T11:46:26.137987"
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 113,
+    "last_processed_time": "2026-05-28T07:04:25.743363"
   },
   "crawler-1-multicrawler-5425cd65-9003-42ad-8b05-783c7e18c627": {
     "last_datetime": "2026-05-16T16:07:13+00:00",
@@ -516,15 +516,69 @@
     "last_processed_time": "2026-05-26T13:40:07.981065"
   },
   "crawler-1-multicrawler-b5c9dead-ef32-45e3-9d7f-07a106f4bf7c": {
-    "last_datetime": "2026-05-25T16:32:42+00:00",
-    "last_uri": "https://www.reddit.com/r/livecoding/comments/1tnebr6/livecoding_sneak_peek_of_an_upcoming_song/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T13:40:09.342385"
+    "last_datetime": "2026-05-27T16:17:09+00:00",
+    "last_uri": "https://www.reddit.com/r/livecoding/comments/1tpad7a/little_remix/",
+    "total_records_processed": 101,
+    "last_processed_time": "2026-05-27T16:59:15.005435"
   },
   "crawler-1-multicrawler-9feef217-17b3-4129-be8d-b4d5e117a106": {
-    "last_datetime": "2026-05-25T16:32:42+00:00",
-    "last_uri": "https://www.reddit.com/r/livecoding/comments/1tnebr6/livecoding_sneak_peek_of_an_upcoming_song/",
-    "total_records_processed": 100,
-    "last_processed_time": "2026-05-26T13:40:10.625982"
+    "last_datetime": "2026-05-27T16:17:09+00:00",
+    "last_uri": "https://www.reddit.com/r/livecoding/comments/1tpad7a/little_remix/",
+    "total_records_processed": 101,
+    "last_processed_time": "2026-05-27T16:59:15.905676"
+  },
+  "crawler-8-687e1566-5c2a-44ed-977c-53a1f6731f5a": {
+    "last_datetime": "2026-05-25T23:05:29+00:00",
+    "last_uri": "https://www.reddit.com/r/technology/comments/1tnow8s/imec_builds_worlds_first_highna_euvfabricated/",
+    "total_records_processed": 1,
+    "last_processed_time": "2026-05-26T20:26:00.430487"
+  },
+  "crawler-9-156bc941-2bae-4e69-ab21-0d47755caaca": {
+    "last_datetime": "2026-05-28T06:21:13+00:00",
+    "last_uri": "https://www.reddit.com/r/soccer/comments/1tpv6uk/philippines_football_league_table_one_matchweek/",
+    "total_records_processed": 3,
+    "last_processed_time": "2026-05-28T07:04:16.474567"
+  },
+  "crawler-4-multicrawler-0016a3c4-4a3e-4919-9345-2f8105ddbd6e": {
+    "last_datetime": "2026-05-26T04:00:23+00:00",
+    "last_uri": "https://www.reddit.com/r/Bitcoin/comments/1tnvl87/its_bitcoin_not_crypto/",
+    "total_records_processed": 128,
+    "last_processed_time": "2026-05-27T06:26:53.522370"
+  },
+  "crawler-1-multicrawler-b89f5dc4-bb9b-4036-bd90-369cda3e8cad": {
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 135,
+    "last_processed_time": "2026-05-28T07:04:05.795428"
+  },
+  "crawler-1-multicrawler-fd22185e-7cca-4b0b-8378-3c77de5becaf": {
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 135,
+    "last_processed_time": "2026-05-28T07:04:06.842782"
+  },
+  "crawler-1-multicrawler-778604ba-5ad2-4559-a936-6e4c893653ee": {
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 135,
+    "last_processed_time": "2026-05-28T07:04:07.590454"
+  },
+  "crawler-1-multicrawler-6661df7a-0965-4d01-827f-00f04ea47e54": {
+    "last_datetime": "2026-05-28T06:33:36+00:00",
+    "last_uri": "https://www.reddit.com/r/programming/comments/1tpvf1q/ring_programming_language_version_127_is_released/",
+    "total_records_processed": 135,
+    "last_processed_time": "2026-05-28T07:04:08.624850"
+  },
+  "crawler-1-63c182e4-6795-4163-86b4-0a3ca82d8816": {
+    "last_datetime": "2026-05-25T21:52:52+00:00",
+    "last_uri": "https://www.reddit.com/r/bittensor_/comments/1tnn4em/why_are_you_still_invested_in_tao/",
+    "total_records_processed": 2,
+    "last_processed_time": "2026-05-28T01:30:48.316669"
+  },
+  "crawler-3-a5199e65-7ce1-4369-bbd7-a96d2a0f393a": {
+    "last_datetime": "2026-05-22T11:44:20+00:00",
+    "last_uri": "https://www.reddit.com/r/WarCollege/comments/1tkgil3/did_the_usuk_air_forces_experience_the_same/",
+    "total_records_processed": 1,
+    "last_processed_time": "2026-05-28T06:31:22.917553"
   }
 }

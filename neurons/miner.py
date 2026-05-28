@@ -196,6 +196,7 @@ class Miner:
         self.on_demand_thread: threading.Thread = None
         self.on_demand_job_queue: asyncio.Queue[OnDemandJob] = asyncio.Queue()
         self.processed_job_ids_cache = utils.LRUSet(capacity=10_000)
+        self._reddit_od_semaphore: typing.Optional[asyncio.Semaphore] = None
 
     def refresh_index(self):
         """
@@ -403,7 +404,7 @@ class Miner:
             except:
                 bt.logging.exception("Failed to append to on_demand_job_queue")
 
-            await asyncio.sleep(5.0)
+            await asyncio.sleep(2.5)
 
     async def process_on_demand_jobs_queue(self):
         while not self.should_exit:
@@ -420,20 +421,20 @@ class Miner:
 
             try:
                 # miner tune this on how fast you can process a job
-                process_on_demand_minimum_duration = dt.timedelta(seconds=5)
-                has_enough_time_to_process = (
-                    dt.datetime.now(dt.timezone.utc)
-                    + process_on_demand_minimum_duration
-                    >= job_request.expire_at
-                )
-                if has_enough_time_to_process:
+                process_on_demand_minimum_duration = dt.timedelta(seconds=6)
+                expires_in = job_request.expire_at - dt.datetime.now(dt.timezone.utc)
+                if expires_in < process_on_demand_minimum_duration:
                     bt.logging.warning(
                         f"Not enough time to process job that expires at {job_request.expire_at}"
                     )
                     continue
 
-                task = self.scrape_on_demand_job(job_request=job_request)
-                asyncio.create_task(task)
+                if job_request.job.platform == "reddit":
+                    await self.scrape_on_demand_job(job_request=job_request)
+                else:
+                    asyncio.create_task(
+                        self.scrape_on_demand_job(job_request=job_request)
+                    )
                 # or
                 # await task
                 # if you want to process 1-1 instead of all in parallel
@@ -518,29 +519,57 @@ class Miner:
             bt.logging.info(
                 f"Submitting and uploading data for job with id: {job_request.id}"
             )
-            try:
-                async with self._on_demand_client() as client:
-                    await client.miner_submit_and_upload(
-                        job_id=job_request.id, data=miner_upload
-                    )
-            except httpx.HTTPStatusError as exc:
-                if exc.response.status_code == 409:
-                    bt.logging.info(
-                        f"Job {job_request.id}: submission already exists, skipping duplicate upload"
+            max_submit_attempts = 3
+            for attempt in range(1, max_submit_attempts + 1):
+                try:
+                    async with self._on_demand_client() as client:
+                        await client.miner_submit_and_upload(
+                            job_id=job_request.id, data=miner_upload
+                        )
+                    break
+                except httpx.HTTPStatusError as exc:
+                    if exc.response.status_code == 409:
+                        bt.logging.info(
+                            f"Job {job_request.id}: submission already exists, skipping duplicate upload"
+                        )
+                        return
+                    if exc.response.status_code == 400 and "upload window expired" in exc.response.text:
+                        bt.logging.warning(
+                            f"Job {job_request.id}: upload window expired before submission"
+                        )
+                        return
+                    if (
+                        500 <= exc.response.status_code < 600
+                        and attempt < max_submit_attempts
+                        and dt.datetime.now(dt.timezone.utc) < job_request.expire_at
+                    ):
+                        retry_delay = 2 * attempt
+                        bt.logging.warning(
+                            f"Job {job_request.id}: transient submit failure HTTP {exc.response.status_code}; "
+                            f"retrying in {retry_delay}s ({attempt}/{max_submit_attempts})"
+                        )
+                        await asyncio.sleep(retry_delay)
+                        continue
+                    bt.logging.exception(
+                        f"Failed to submit and upload data for job with {job_request.id}"
                     )
                     return
-                if exc.response.status_code == 400 and "upload window expired" in exc.response.text:
-                    bt.logging.warning(
-                        f"Job {job_request.id}: upload window expired before submission"
+                except Exception:
+                    if (
+                        attempt < max_submit_attempts
+                        and dt.datetime.now(dt.timezone.utc) < job_request.expire_at
+                    ):
+                        retry_delay = 2 * attempt
+                        bt.logging.warning(
+                            f"Job {job_request.id}: transient submit error; "
+                            f"retrying in {retry_delay}s ({attempt}/{max_submit_attempts})"
+                        )
+                        await asyncio.sleep(retry_delay)
+                        continue
+                    bt.logging.exception(
+                        f"Failed to submit and upload data for job with {job_request.id}"
                     )
                     return
-                bt.logging.exception(
-                    f"Failed to submit and upload data for job with {job_request.id}"
-                )
-            except Exception:
-                bt.logging.exception(
-                    f"Failed to submit and upload data for job with {job_request.id}"
-                )
         except Exception:
             bt.logging.exception("Failed to process scrape on demand job")
 
@@ -775,13 +804,23 @@ class Miner:
                 reddit_keywords = synapse.keywords or []
                 reddit_subreddit = None
                 if reddit_keywords:
-                    candidate = reddit_keywords[0].strip().removeprefix("r/")
-                    if (
-                        2 <= len(candidate) <= 21
-                        and all(c.isalnum() or c == "_" for c in candidate)
-                    ):
-                        reddit_subreddit = candidate
-                        reddit_keywords = reddit_keywords[1:]
+                    raw_candidate = reddit_keywords[0].strip()
+                    if raw_candidate.lower().startswith("r/"):
+                        candidate = raw_candidate[3:].strip()
+                        if (
+                            2 <= len(candidate) <= 21
+                            and all(c.isalnum() or c == "_" for c in candidate)
+                        ):
+                            reddit_subreddit = candidate
+                            reddit_keywords = reddit_keywords[1:]
+                    elif len(reddit_keywords) == 1:
+                        candidate = raw_candidate.removeprefix("r/")
+                        if (
+                            2 <= len(candidate) <= 21
+                            and all(c.isalnum() or c == "_" for c in candidate)
+                        ):
+                            reddit_subreddit = candidate
+                            reddit_keywords = None
 
                 bt.logging.info(
                     f"Reddit on-demand routing: subreddit={reddit_subreddit or 'all'}, "
