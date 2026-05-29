@@ -264,6 +264,18 @@
         }
     },
     {
+        "id": "crawler-6-b3520dd0-b5fb-49ae-8d62-1c8f8264ddda",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#moneytok",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
         "id": "crawler-11-2pxfbffztyj4sw9pqr-ue",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -285,210 +297,6 @@
             "label": null,
             "post_start_datetime": "2026-05-20T22:00:00",
             "post_end_datetime": "2026-05-23T22:00:00"
-        }
-    },
-    {
-        "id": "crawler-10-3b6711bf-d7d0-4d55-83d8-0c4bea6ff4fd",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "reddit",
-            "label": "r/kpophelp",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-8-359fb9bd-069b-488b-955a-2de0cf9e6e14",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#marketsentiment",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-8-6ecfa77d-5f4a-420a-9d16-afc68e7b2811",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#creatoreconomy",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-12-25a4c9e2-38c2-4e98-b90b-c6d679826d4d",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#texttomusic",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-13-5db8424d-22f0-4180-a2d7-cc00535ee959",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "super trainers",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-14-5db8424d-22f0-4180-a2d7-cc00535ee959",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "vaporfly",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-9-a4662485-f32f-4bd6-aed7-6e3dbced4176",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "gymtok",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-12-147a6c39-1641-46d9-ba29-927248ea719d",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "zyn",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-16-147a6c39-1641-46d9-ba29-927248ea719d",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#tobaccofree",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-12-687e1566-5c2a-44ed-977c-53a1f6731f5a",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "generative ai",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-17-687e1566-5c2a-44ed-977c-53a1f6731f5a",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "open source model",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-17-de81abb7-ec6d-4cc0-967d-bd1801b95235",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "reddit",
-            "label": "r/ozempic",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-8-49a8759f-6278-4b61-9f5f-034a07335893",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "eu regulation",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-4-a3f1f5af-6c9b-4af8-bc41-9b0f42bb06b7",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#defi",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-2-xnyn-cexmxmg70lbpbr2e",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "tennis",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-04-21T22:00:00",
-            "post_end_datetime": "2026-05-22T21:59:59"
-        }
-    },
-    {
-        "id": "crawler-1-xnyn-cexmxmg70lbpbr2e",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#tennis",
-            "post_start_datetime": "2026-04-21T22:00:00",
-            "post_end_datetime": "2026-05-22T21:59:59"
-        }
-    },
-    {
-        "id": "crawler-0-xnyn-cexmxmg70lbpbr2e",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "tennis",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-04-21T22:00:00",
-            "post_end_datetime": "2026-05-22T21:59:59"
         }
     },
     {
@@ -780,11 +588,35 @@
         }
     },
     {
-        "id": "crawler-4-aad5c1f5-9919-4a54-8da9-664f3993fc61",
+        "id": "crawler-5-f227952e-7f3d-4693-85e2-4ad7521696ff",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
-            "keyword": "oil wind",
+            "keyword": null,
+            "platform": "x",
+            "label": "#tiktokmusic",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-10-81c83658-f015-416d-bc41-28b69740a78d",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#ticketfees",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-4-93337db0-86ec-4fa0-a4c1-3beb21114383",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "viewer emotion",
             "platform": "x",
             "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
@@ -792,11 +624,35 @@
         }
     },
     {
-        "id": "crawler-0-816170a0-0007-417d-929c-8f0f45318940",
+        "id": "crawler-7-8f70de82-5881-443c-a742-1fa1adf02519",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
-            "keyword": "2025",
+            "keyword": null,
+            "platform": "x",
+            "label": "#factoryfarming",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-6-01332ba1-d07e-4287-84d2-db1d482e9af7",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#aquaticlife",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-2-01332ba1-d07e-4287-84d2-db1d482e9af7",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "coral health",
             "platform": "x",
             "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
@@ -804,12 +660,96 @@
         }
     },
     {
-        "id": "crawler-2-b13ec2c0-4bc0-4baf-a138-5c964bdfab0c",
+        "id": "crawler-12-71b22c75-9ac5-4798-8838-c8875e260c41",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
-            "keyword": "rebound",
+            "keyword": null,
             "platform": "x",
+            "label": "#lowabv",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-8-30d1426a-d702-4929-b18d-5d0808609e92",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#cellardoors",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-2-7dda24dc-6d35-42c2-a560-9254730b389f",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "hello vino",
+            "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-26-99acc274-5631-4174-b7ca-6b19f05c6e8b",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "apps for wine",
+            "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-30-99acc274-5631-4174-b7ca-6b19f05c6e8b",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#winetech",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-3-7b393978-d6b4-4005-b4b2-44745c692231",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "export sentiment",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-3-bdc7889c-ceab-4d96-aaf4-92751eb9d8ef",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "battery chain",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-1-7a9fca64-5e9c-418c-a9ed-65063baed9ca",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "2025 tours",
+            "platform": "reddit",
             "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
@@ -1080,25 +1020,61 @@
         }
     },
     {
-        "id": "crawler-4-f14630ff-dd22-4687-a24d-d3ffe630e851",
+        "id": "crawler-7-0bd76a53-2f41-4ea9-b634-df8586cb70dc",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
             "keyword": null,
             "platform": "x",
-            "label": "#investorsentiment",
+            "label": "#redlist",
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
     },
     {
-        "id": "crawler-6-63c182e4-6795-4163-86b4-0a3ca82d8816",
+        "id": "crawler-6-cee4a0dc-9501-41b5-99b9-c6d7748dbaa3",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
             "keyword": null,
             "platform": "x",
-            "label": "#bittensor",
+            "label": "#catbreeds",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-6-b727bb70-54fb-42a9-966e-d59289e7ea15",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#taxonomia",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-1-a91c1a1c-e1d2-4073-9617-36406f4e6314",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "counterfeit wine",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-3-a91c1a1c-e1d2-4073-9617-36406f4e6314",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "wine fraud",
+            "platform": "reddit",
+            "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
@@ -1110,30 +1086,6 @@
         "params": {
             "keyword": "youtube migration",
             "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-4-6f5fd82a-0ee6-467e-98e8-17245026b813",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "platform ban",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-2-77696377-fb9f-4767-8b96-e947c71d94c5",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "creator burnout",
-            "platform": "reddit",
             "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
@@ -1152,12 +1104,12 @@
         }
     },
     {
-        "id": "crawler-8-d1b1b12e-690e-43ab-a008-a177112d70a9",
+        "id": "crawler-2-77696377-fb9f-4767-8b96-e947c71d94c5",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
-            "keyword": "pro-abortion",
-            "platform": "x",
+            "keyword": "creator burnout",
+            "platform": "reddit",
             "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
@@ -3564,18 +3516,6 @@
         }
     },
     {
-        "id": "crawler-6-0a861172-6219-4f57-a3d9-f029dd3fe59a",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#uktrains",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
         "id": "crawler-4-0a861172-6219-4f57-a3d9-f029dd3fe59a",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -3583,6 +3523,18 @@
             "keyword": null,
             "platform": "x",
             "label": "#uktransport",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-6-0a861172-6219-4f57-a3d9-f029dd3fe59a",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#uktrains",
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
@@ -3624,18 +3576,6 @@
         }
     },
     {
-        "id": "crawler-7-21ad5b42-537b-4601-91a2-296484ccf461",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "macro trends",
-            "platform": "reddit",
-            "label": "r/cryptomarkets",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
         "id": "crawler-8-f326f076-8d7d-4d2d-beee-e3517fe3f0c8",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -3648,168 +3588,12 @@
         }
     },
     {
-        "id": "crawler-8-be4fadb7-a4a2-4713-8f1b-fe2a331c9c01",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#videomarketing",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-8-6f5fd82a-0ee6-467e-98e8-17245026b813",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#ttpa",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
         "id": "crawler-4-77696377-fb9f-4767-8b96-e947c71d94c5",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
             "keyword": "tiktok burnout",
             "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-16-d1b1b12e-690e-43ab-a008-a177112d70a9",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#scotus",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-9-25a4c9e2-38c2-4e98-b90b-c6d679826d4d",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "text to audio",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-6-5db8424d-22f0-4180-a2d7-cc00535ee959",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "carbon plated",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-5-5db8424d-22f0-4180-a2d7-cc00535ee959",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "carbon plate shoes",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-1-3c43f859-0930-42ac-aaf3-3a6f6eb9fee1",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "autonomous sensory meridian response",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-3-1e5b2b0b-4718-4c92-a7b8-b168963434b8",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "ptfe",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-25-687e1566-5c2a-44ed-977c-53a1f6731f5a",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#genai",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-26-687e1566-5c2a-44ed-977c-53a1f6731f5a",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "reddit",
-            "label": "r/ai_agents",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-8-687e1566-5c2a-44ed-977c-53a1f6731f5a",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "gen ai",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-10-729ef49d-95d7-4ac8-a7df-957b2ecf3c07",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "israel",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-18-f137c0a3-6fe3-41ba-8d4a-9dc4395a295f",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "us immigration",
-            "platform": "x",
             "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
@@ -4056,24 +3840,24 @@
         }
     },
     {
-        "id": "crawler-7-71b22c75-9ac5-4798-8838-c8875e260c41",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "zero wine",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
         "id": "crawler-2-71b22c75-9ac5-4798-8838-c8875e260c41",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
             "keyword": "wine trends",
             "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-7-71b22c75-9ac5-4798-8838-c8875e260c41",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "zero wine",
+            "platform": "reddit",
             "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
@@ -4140,66 +3924,6 @@
         }
     },
     {
-        "id": "crawler-3-69a50e9d-653f-43dc-8fce-10567a16a5c4",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "export sentiment",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-6-816170a0-0007-417d-929c-8f0f45318940",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#israeltech",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-5-f22a51c1-5d27-48ea-b8b0-a744e91ec9ac",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "seismic events",
-            "platform": "reddit",
-            "label": "r/geology",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-1-dc1b3950-98c8-4039-b99f-c14b34cae004",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "cia venezuela",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-5-57500d22-f881-4e83-8676-4356006144dd",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#psgchampion",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
         "id": "crawler-4-f326f076-8d7d-4d2d-beee-e3517fe3f0c8",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -4207,138 +3931,6 @@
             "keyword": null,
             "platform": "x",
             "label": "#crossposting",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-24-f137c0a3-6fe3-41ba-8d4a-9dc4395a295f",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "reddit",
-            "label": "r/immigration",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-10-f137c0a3-6fe3-41ba-8d4a-9dc4395a295f",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "ice protest",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-12-68dc4627-f424-4f3d-bd29-45b3fab171a7",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "petrol subsidy",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-9-68dc4627-f424-4f3d-bd29-45b3fab171a7",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "green policy",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-9-156bc941-2bae-4e69-ab21-0d47755caaca",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "football league",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-9-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "crypto policy",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-17-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "reddit",
-            "label": "r/cryptocurrency",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-11-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "etf",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-0-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "ath",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-11-49a8759f-6278-4b61-9f5f-034a07335893",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#airegulation",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-5-a3f1f5af-6c9b-4af8-bc41-9b0f42bb06b7",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#ethereum",
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
@@ -4548,114 +4140,6 @@
         }
     },
     {
-        "id": "crawler-7-be4fadb7-a4a2-4713-8f1b-fe2a331c9c01",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#shortformvideo",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-7-6f5fd82a-0ee6-467e-98e8-17245026b813",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#politicalads",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-9-b1508b52-8488-48c0-aa1d-eec713fb5cf0",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#scalpcare",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-18-5db8424d-22f0-4180-a2d7-cc00535ee959",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#supershoes",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-5-147a6c39-1641-46d9-ba29-927248ea719d",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "fre pouch",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-1-147a6c39-1641-46d9-ba29-927248ea719d",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "sesh+",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-0-147a6c39-1641-46d9-ba29-927248ea719d",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "sesh+",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-20-f137c0a3-6fe3-41ba-8d4a-9dc4395a295f",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#border",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-18-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "reddit",
-            "label": "r/eurozone",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
         "id": "crawler-0-multicrawler-afab2b59-d64d-4c46-8952-22a049b10a06",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -4848,11 +4332,47 @@
         }
     },
     {
+        "id": "crawler-4-9e9ae11c-4288-4b4d-b90c-2ee6c9ad70b8",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#aianxiety",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-0-b3520dd0-b5fb-49ae-8d62-1c8f8264ddda",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "uk financial literacy",
+            "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
         "id": "crawler-1-0a861172-6219-4f57-a3d9-f029dd3fe59a",
         "weight": 1.0,
         "max_rows": 2000000,
         "params": {
             "keyword": "commuter frustration",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-3-f227952e-7f3d-4693-85e2-4ad7521696ff",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "music billboard",
             "platform": "reddit",
             "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
@@ -4927,18 +4447,6 @@
             "keyword": null,
             "platform": "x",
             "label": "#animalagriculture",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-3-042d3fb8-4a64-46c6-9822-514233db00e2",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "trade sentiment",
-            "platform": "reddit",
-            "label": null,
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
@@ -5052,6 +4560,42 @@
         }
     },
     {
+        "id": "crawler-4-b3520dd0-b5fb-49ae-8d62-1c8f8264ddda",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#tiktokfinance",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-0-fa041e13-eb0e-459c-b35c-056723b8aa3e",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "uk green policy",
+            "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-1-aef44c78-1505-4afa-b5e7-5a01390e7506",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "artist cancellations",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
         "id": "crawler-3-d8044f7b-1576-465e-950a-e56d6b67f7d6",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -5071,6 +4615,30 @@
             "keyword": "conservation fundraising",
             "platform": "reddit",
             "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-2-0bd76a53-2f41-4ea9-b634-df8586cb70dc",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "conservation fundraising",
+            "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-6-0bd76a53-2f41-4ea9-b634-df8586cb70dc",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#iucnredlist",
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
@@ -5124,6 +4692,42 @@
         }
     },
     {
+        "id": "crawler-23-f98e07ac-b7c6-4411-a839-2e1c3e3b8a17",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#rutadelvino",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-3-f98e07ac-b7c6-4411-a839-2e1c3e3b8a17",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "english wine",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-14-f98e07ac-b7c6-4411-a839-2e1c3e3b8a17",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#georgianwine",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
         "id": "crawler-22-f98e07ac-b7c6-4411-a839-2e1c3e3b8a17",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -5160,162 +4764,6 @@
         }
     },
     {
-        "id": "crawler-5-3b6711bf-d7d0-4d55-83d8-0c4bea6ff4fd",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "comeback wave",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-7-69a50e9d-653f-43dc-8fce-10567a16a5c4",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#evpricewar",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-1-c6031fbd-f854-4f51-a1b7-e7116781be1c",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "ethiopia peace",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-0-cbcf2956-19c1-485a-8c08-ab1f64503e7e",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "kenya fintech",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-1-daafdb6e-4ce8-4b64-a916-b1ae35891f39",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "vietnam fdi",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-8-b13ec2c0-4bc0-4baf-a138-5c964bdfab0c",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#visapolicy",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-0-35e2244f-b4a1-47fb-b6a4-bb0b46f33fe2",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "esg debate",
-            "platform": "x",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-10-ac680aab-c0e2-4393-b1be-27b2829383a5",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "reddit",
-            "label": "r/ethfinance",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-4-f22a51c1-5d27-48ea-b8b0-a744e91ec9ac",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "research data",
-            "platform": "reddit",
-            "label": "r/datasets",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-1-63c182e4-6795-4163-86b4-0a3ca82d8816",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "$tao",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-3-bae3f245-5c52-4542-8460-dbe2a88057c9",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#politicalsymbolism",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-5-dc1b3950-98c8-4039-b99f-c14b34cae004",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#usvenezuela",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-1-6f5fd82a-0ee6-467e-98e8-17245026b813",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "eu campaigns",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
         "id": "crawler-12-77696377-fb9f-4767-8b96-e947c71d94c5",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -5335,54 +4783,6 @@
             "keyword": "content creation burnout",
             "platform": "reddit",
             "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-8-d581c5cf-9d2b-48f4-9a21-9da62ecbdf90",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#experiential",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-3-147a6c39-1641-46d9-ba29-927248ea719d",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": "alp pouch",
-            "platform": "reddit",
-            "label": null,
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-11-41166513-571f-49a3-aec6-7f881067e043",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "x",
-            "label": "#youtubecharts",
-            "post_start_datetime": "2026-01-31T00:08:46.500333",
-            "post_end_datetime": "2026-05-01T00:08:46.500333"
-        }
-    },
-    {
-        "id": "crawler-15-de81abb7-ec6d-4cc0-967d-bd1801b95235",
-        "weight": 1.0,
-        "max_rows": 2000000,
-        "params": {
-            "keyword": null,
-            "platform": "reddit",
-            "label": "r/diabetes",
             "post_start_datetime": "2026-01-31T00:08:46.500333",
             "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
@@ -5493,6 +4893,18 @@
             "label": "r/reddevils",
             "post_start_datetime": "2026-03-28T04:08:13",
             "post_end_datetime": "2026-05-27T04:08:13"
+        }
+    },
+    {
+        "id": "crawler-10-71b22c75-9ac5-4798-8838-c8875e260c41",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#wineindustry",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
     },
     {
@@ -5664,6 +5076,18 @@
         }
     },
     {
+        "id": "crawler-13-71b22c75-9ac5-4798-8838-c8875e260c41",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#nonalcoholicwine",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
         "id": "crawler-3-multicrawler-0ff3a20a-122c-4dff-bc06-25c2f7da3c39",
         "weight": 1.0,
         "max_rows": 2000000,
@@ -5781,6 +5205,126 @@
             "label": "r/jee",
             "post_start_datetime": "2026-03-28T04:08:13",
             "post_end_datetime": "2026-05-27T04:08:13"
+        }
+    },
+    {
+        "id": "crawler-3-30d1426a-d702-4929-b18d-5d0808609e92",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "wine testing",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-18-7dda24dc-6d35-42c2-a560-9254730b389f",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#winepairing",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-3-7dda24dc-6d35-42c2-a560-9254730b389f",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "hello vino",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-1-7dda24dc-6d35-42c2-a560-9254730b389f",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "good pair days",
+            "platform": "reddit",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-4-99acc274-5631-4174-b7ca-6b19f05c6e8b",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "hello vino",
+            "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-0-8d9fafb4-c022-4260-abc5-8509c844ad99",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "bolivia lithium",
+            "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-0-92584c41-0c2b-489e-882c-6d880c89533a",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "colombia peace",
+            "platform": "x",
+            "label": null,
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-2-24504ca3-eeb7-4127-8ab5-ba8c043c2aac",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#freezetherent",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-10-24504ca3-eeb7-4127-8ab5-ba8c043c2aac",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": "cuomo supporters",
+            "platform": "reddit",
+            "label": "r/democrats",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
+        }
+    },
+    {
+        "id": "crawler-8-77696377-fb9f-4767-8b96-e947c71d94c5",
+        "weight": 1.0,
+        "max_rows": 2000000,
+        "params": {
+            "keyword": null,
+            "platform": "x",
+            "label": "#creatorburnout",
+            "post_start_datetime": "2026-01-31T00:08:46.500333",
+            "post_end_datetime": "2026-05-01T00:08:46.500333"
         }
     },
     {

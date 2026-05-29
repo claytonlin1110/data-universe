@@ -24,10 +24,10 @@
     "last_processed_time": "2026-05-25T16:00:22.535017"
   },
   "crawler-11-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c": {
-    "last_datetime": "2026-05-27T04:47:22+00:00",
-    "last_uri": "https://www.reddit.com/r/wallstreetbets/comments/1tov7u7/my_wsb_inspired_strategy_of_gambling_and_praying/",
-    "total_records_processed": 57,
-    "last_processed_time": "2026-05-27T05:02:44.504804"
+    "last_datetime": "2026-05-28T00:15:59+00:00",
+    "last_uri": "https://www.reddit.com/r/wallstreetbets/comments/1tpng46/i_like_to_take_profits_safely/",
+    "total_records_processed": 58,
+    "last_processed_time": "2026-05-28T17:02:07.049176"
   },
   "crawler-17-41e4e3b8-1a17-40a8-8de8-6eaa3ae6b25c": {
     "last_datetime": "2026-05-26T01:13:25+00:00",
@@ -240,10 +240,10 @@
     "last_processed_time": "2026-05-28T09:04:39.468883"
   },
   "crawler-1-multicrawler-ede83707-20c4-4476-92cf-55c3138d6f43": {
-    "last_datetime": "2026-05-27T11:35:31+00:00",
-    "last_uri": "https://www.reddit.com/r/lisp/comments/1tp2vq2/a_brief_note_about_slot_access_cost_in_common_lisp/",
-    "total_records_processed": 102,
-    "last_processed_time": "2026-05-27T12:18:28.839315"
+    "last_datetime": "2026-05-28T14:24:29+00:00",
+    "last_uri": "https://www.reddit.com/r/lisp/comments/1tq566g/spacetree_workspace_management_trees_in_emacs/",
+    "total_records_processed": 106,
+    "last_processed_time": "2026-05-28T15:56:44.432023"
   },
   "crawler-1-multicrawler-8c289fd4-e216-46b7-ba37-b64e14c138d4": {
     "last_datetime": "2026-05-28T06:33:36+00:00",
@@ -366,10 +366,10 @@
     "last_processed_time": "2026-05-28T07:03:45.773245"
   },
   "crawler-1-multicrawler-c15051f3-1a7a-4c3c-873a-8f8f1c9966cc": {
-    "last_datetime": "2026-05-27T11:35:31+00:00",
-    "last_uri": "https://www.reddit.com/r/lisp/comments/1tp2vq2/a_brief_note_about_slot_access_cost_in_common_lisp/",
-    "total_records_processed": 102,
-    "last_processed_time": "2026-05-27T12:18:26.186754"
+    "last_datetime": "2026-05-28T14:24:29+00:00",
+    "last_uri": "https://www.reddit.com/r/lisp/comments/1tq566g/spacetree_workspace_management_trees_in_emacs/",
+    "total_records_processed": 106,
+    "last_processed_time": "2026-05-28T15:56:40.464764"
   },
   "crawler-1-multicrawler-8795ce69-9ff2-43ab-a160-0abce789a5a8": {
     "last_datetime": "2026-05-28T07:30:02+00:00",
@@ -516,16 +516,16 @@
     "last_processed_time": "2026-05-26T13:40:07.981065"
   },
   "crawler-1-multicrawler-b5c9dead-ef32-45e3-9d7f-07a106f4bf7c": {
-    "last_datetime": "2026-05-27T16:17:09+00:00",
-    "last_uri": "https://www.reddit.com/r/livecoding/comments/1tpad7a/little_remix/",
-    "total_records_processed": 101,
-    "last_processed_time": "2026-05-27T16:59:15.005435"
+    "last_datetime": "2026-05-28T16:51:31+00:00",
+    "last_uri": "https://www.reddit.com/r/livecoding/comments/1tq98tr/gosuraj_the_ice_is_burning/",
+    "total_records_processed": 102,
+    "last_processed_time": "2026-05-28T18:34:38.337553"
   },
   "crawler-1-multicrawler-9feef217-17b3-4129-be8d-b4d5e117a106": {
-    "last_datetime": "2026-05-27T16:17:09+00:00",
-    "last_uri": "https://www.reddit.com/r/livecoding/comments/1tpad7a/little_remix/",
-    "total_records_processed": 101,
-    "last_processed_time": "2026-05-27T16:59:15.905676"
+    "last_datetime": "2026-05-28T16:51:31+00:00",
+    "last_uri": "https://www.reddit.com/r/livecoding/comments/1tq98tr/gosuraj_the_ice_is_burning/",
+    "total_records_processed": 102,
+    "last_processed_time": "2026-05-28T18:34:39.563158"
   },
   "crawler-8-687e1566-5c2a-44ed-977c-53a1f6731f5a": {
     "last_datetime": "2026-05-25T23:05:29+00:00",
